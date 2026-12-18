@@ -1,16 +1,23 @@
-## Hi there 👋
+<a href="https://n-haru0524.github.io/web/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Haruto Nagai (永井 陽斗) — M2 Student @ Harada Lab., Osaka University — Robotic assembly / Assembly sequence planning / Dual-arm motion generation / Imitation learning"></picture></a>
 
-<!--
-**N-Haru0524/N-Haru0524** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- github:start -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="GitHub stats"></picture>
+<!-- github:end -->
 
-Here are some ideas to get you started:
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/research-dark.svg"><img src="assets/research-light.svg" width="100%" alt="Research — Publications"></picture>
+<a href="https://n-haru0524.github.io/web/publications/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pub-0-dark.svg"><img src="assets/pub-0-light.svg" width="100%" alt="IROS 2025 (Hangzhou, China): Assembly Sequence Planning Considering Robotic Motion Costs and Multi-Operation Constraints"></picture></a>
+<a href="https://n-haru0524.github.io/web/publications/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pub-1-dark.svg"><img src="assets/pub-1-light.svg" width="100%" alt="RSJ 2026 (Kanazawa): Dual-Arm Assembly Planning with Visual Constraints and Precise Motion Correction"></picture></a>
+<a href="https://n-haru0524.github.io/web/publications/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pub-2-dark.svg"><img src="assets/pub-2-light.svg" width="100%" alt="ROBOMECH 2025 (Yamagata): Assembly Sequence Planning Considering Per-Part Workflow Constraints and Motion Costs"></picture></a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg"><img src="assets/projects-light.svg" width="100%" alt="Projects"></picture>
+<a href="https://github.com/N-Haru0524/tachikoma"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-tachikoma-dark.svg"><img src="assets/tile-tachikoma-light.svg" width="100%" alt="tachikoma — MuJoCo simulation of a quadruped home robot: step-climbing and torque validation (Python, Simulation)"></picture></a><a href="https://github.com/N-Haru0524/cam_ros2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-cam-ros2-dark.svg"><img src="assets/tile-cam-ros2-light.svg" width="50%" alt="cam_ros2 — Dual USB camera publisher with episode recording for datasets (Python, ROS 2 / Docker)"></picture></a><a href="https://github.com/N-Haru0524/train_Isaac_sim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-train-isaac-sim-dark.svg"><img src="assets/tile-train-isaac-sim-light.svg" width="50%" alt="train_Isaac_sim — Isaac Sim livestream containers for multi-group hands-on training (Docker, Isaac Sim / Tailscale)"></picture></a><a href="https://n-haru0524.github.io/thesis_timer/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-thesis-timer-dark.svg"><img src="assets/tile-thesis-timer-light.svg" width="50%" alt="thesis_timer — Countdown timer to thesis deadlines, runs in the browser (JavaScript, Live)"></picture></a><a href="https://n-haru0524.github.io/web/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-web-dark.svg"><img src="assets/tile-web-light.svg" width="50%" alt="web — Personal website (bilingual, Jekyll / al-folio) (HTML, Live)"></picture></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills-head-dark.svg"><img src="assets/skills-head-light.svg" width="100%" alt="Skills"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg"><img src="assets/skills-light.svg" width="100%" alt="Skills — Languages: Python, C++ / Robotics &amp; Sim: ROS 2, MoveIt, Isaac Sim / Isaac Lab, MuJoCo, Panda3D, Kawasaki RS007L / Machine Learning: PyTorch, Behavior Cloning, Diffusion Policy, ResNet / CAD &amp; Fabrication: Fusion 360, Onshape, CadQuery, 3D printing, Lathe / Welding / Dev &amp; Infra: Git, Docker, Linux, Tailscale, VS Code, Claude Code"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/timeline-head-dark.svg"><img src="assets/timeline-head-light.svg" width="100%" alt="Timeline"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg"><img src="assets/timeline-light.svg" width="100%" alt="Timeline — 2026: RSJ 2026 (Kanazawa) — presentation / 2025: IROS 2025 (Hangzhou) — presentation / 2025: ROBOMECH 2025 (Yamagata) — presentation / 2025: M.Eng. program, Graduate School of Engineering Science, Osaka Univ. / 2023: Transferred to School of Engineering Science, Osaka Univ. / 2018: NIT (KOSEN), Maizuru College — Control Engineering"></picture>
+
+<p><a href="https://n-haru0524.github.io/web/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-website-dark.svg"><img src="assets/link-website-light.svg" width="" alt="Website"></picture></a>&nbsp;<a href="https://www.linkedin.com/in/haruto-nagai-185848401/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" width="" alt="LinkedIn"></picture></a></p>
+
+<a href="https://n-haru0524.github.io/web/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><img src="assets/footer-light.svg" width="100%" alt="Haruto Nagai — https://n-haru0524.github.io/web/"></picture></a>
