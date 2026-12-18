@@ -1,0 +1,51 @@
+{
+  "user": "N-Haru0524",
+  "site": "https://n-haru0524.github.io/web/",
+  "hero": {
+    "name": "Haruto Nagai",
+    "name_ja": "永井 陽斗",
+    "role": "M2 Student @ Harada Lab., Osaka University",
+    "lines": [
+      "Robotic assembly / Assembly sequence planning",
+      "Dual-arm motion generation / Imitation learning"
+    ],
+    "tags": ["ROS 2", "Isaac Sim", "MuJoCo", "PyTorch", "Python", "C++"]
+  },
+  "publications": [
+    {"venue": "IROS 2025", "place": "Hangzhou, China", "kind": "International Conference",
+     "title": "Assembly Sequence Planning Considering Robotic Motion Costs and Multi-Operation Constraints",
+     "url": "https://n-haru0524.github.io/web/publications/"},
+    {"venue": "RSJ 2026", "place": "Kanazawa", "kind": "Domestic Conference (JA)",
+     "title": "Dual-Arm Assembly Planning with Visual Constraints and Precise Motion Correction",
+     "url": "https://n-haru0524.github.io/web/publications/"},
+    {"venue": "ROBOMECH 2025", "place": "Yamagata", "kind": "Domestic Conference (JA)",
+     "title": "Assembly Sequence Planning Considering Per-Part Workflow Constraints and Motion Costs",
+     "url": "https://n-haru0524.github.io/web/publications/"}
+  ],
+  "projects": [
+    {"name": "tachikoma", "repo": "N-Haru0524/tachikoma", "desc": "MuJoCo simulation of a quadruped home robot: step-climbing and torque validation", "meta": "Simulation", "lang": "Python", "wide": true},
+    {"name": "cam_ros2", "repo": "N-Haru0524/cam_ros2", "desc": "Dual USB camera publisher with episode recording for datasets", "meta": "ROS 2 / Docker", "lang": "Python"},
+    {"name": "train_Isaac_sim", "repo": "N-Haru0524/train_Isaac_sim", "desc": "Isaac Sim livestream containers for multi-group hands-on training", "meta": "Isaac Sim / Tailscale", "lang": "Docker"},
+    {"name": "thesis_timer", "repo": "N-Haru0524/thesis_timer", "url": "https://n-haru0524.github.io/thesis_timer/", "desc": "Countdown timer to thesis deadlines, runs in the browser", "meta": "Live", "lang": "JavaScript"},
+    {"name": "web", "repo": "N-Haru0524/web", "url": "https://n-haru0524.github.io/web/", "desc": "Personal website (bilingual, Jekyll / al-folio)", "meta": "Live", "lang": "HTML"}
+  ],
+  "skills": [
+    ["Languages", ["Python", "C++"]],
+    ["Robotics & Sim", ["ROS 2", "MoveIt", "Isaac Sim / Isaac Lab", "MuJoCo", "Panda3D", "Kawasaki RS007L"]],
+    ["Machine Learning", ["PyTorch", "Behavior Cloning", "Diffusion Policy", "ResNet"]],
+    ["CAD & Fabrication", ["Fusion 360", "Onshape", "CadQuery", "3D printing", "Lathe / Welding"]],
+    ["Dev & Infra", ["Git", "Docker", "Linux", "Tailscale", "VS Code", "Claude Code"]]
+  ],
+  "timeline": [
+    ["2026", "RSJ 2026 (Kanazawa) — presentation"],
+    ["2025", "IROS 2025 (Hangzhou) — presentation"],
+    ["2025", "ROBOMECH 2025 (Yamagata) — presentation"],
+    ["2025", "M.Eng. program, Graduate School of Engineering Science, Osaka Univ."],
+    ["2023", "Transferred to School of Engineering Science, Osaka Univ."],
+    ["2018", "NIT (KOSEN), Maizuru College — Control Engineering"]
+  ],
+  "links": [
+    ["Website", "https://n-haru0524.github.io/web/"],
+    ["LinkedIn", "https://www.linkedin.com/in/haruto-nagai-185848401/"]
+  ]
+}

@@ -1,0 +1,41 @@
+name: Profile README images
+
+# assets/ の画像と README.md を readme/content.json と GitHub の公開データから毎日作り直す．
+# 変化があったときだけコミットする．
+on:
+  schedule:
+    - cron: "0 15 * * *"   # 毎日 0:00 JST
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "readme/build.py"
+      - "readme/content.json"
+      - ".github/workflows/profile.yml"
+
+concurrency:
+  group: profile-readme
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build images
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 readme/build.py
+      - name: Commit if changed
+        run: |
+          if [ -z "$(git status --porcelain -- assets README.md readme/stats.json)" ]; then
+            echo "No changes"; exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- assets README.md readme/stats.json
+          git commit -m "chore: update profile README images"
+          git pull --rebase origin main
+          git push origin HEAD:main
