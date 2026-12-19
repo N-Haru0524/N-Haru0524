@@ -1,7 +1,7 @@
 <a href="https://n-haru0524.github.io/web/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Haruto Nagai (永井 陽斗) — M2 Student @ Harada Lab., Osaka University — Robotic assembly / Assembly sequence planning / Dual-arm motion generation / Imitation learning"></picture></a>
 
 <!-- github:start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="GitHub — Contributions in the last year: 622 / Commits 601 / Pull requests 9 / Public repos 13 / Stars 0 / Top languages: Python, Liquid, JavaScript, Shell, Dockerfile"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="GitHub — Contributions in the last year: 624 / Commits 603 / Pull requests 9 / Public repos 13 / Stars 0 / Top languages: Python, Liquid, JavaScript, Shell, Dockerfile"></picture>
 <!-- github:end -->
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/research-dark.svg"><img src="assets/research-light.svg" width="100%" alt="Research — Publications"></picture>
